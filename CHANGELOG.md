@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.13 - 2026-12-31
+- KOF2001/02/03 native arcade cards, 40/43/34 selectable identities and 118/118/128 exact displayed command rows. Hidden moves, leader and ratio mechanics, MVS secrets, labeled P/K vs double strength. All 290 public pairs verified; native center/CFG intact, physical readability and gameplay not tested.
+
 ## v1.0.12 - 2026-12-31
 - KOF2000: native 34 printed player portraits plus archived Kula identity; 126 displayed commands, all 82 DM/43 SDM sourced with exact shared-strength legend and secret/striker inputs. Original openings/CFG and 290 public pairs verified.
 
