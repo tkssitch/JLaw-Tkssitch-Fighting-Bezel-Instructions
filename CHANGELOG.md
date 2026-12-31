@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.10 - 2026-12-31
+- KOF96, KOF97 and Practice Mode: 27/35/35 playable entries, 122/123/123 scoped command rows and all previous super/follow-up rows, original SNK card and native portraits. Clearer Advanced/Extra rules and exact base MVS secrets (practice AES availability not tested); isolated KOF95 code contrast correction. 290 pairs validated, original openings/CFG preserved.
+
 ## v1.0.9 - 2026-12-31
 - KOF94, KOF94 Team Edit v1.4.2 and KOF95 updated using authentic SNK color player-card illustrations and per-title original arcade print. 115/115/130 named source rows and all prior DMs, exact team and hidden boss rules. Original alpha, CFG preserved; 290 pairs validated. Dense cards await cabinet reading-distance verification.
 
