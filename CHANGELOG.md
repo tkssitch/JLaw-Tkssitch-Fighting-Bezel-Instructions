@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.5 - 2026-12-31
+- Revised Fatal Fury and Fatal Fury 2 with source-native SNK art, 19/36 named command rows and all eight FF2 desperation moves. Regional inputs, two original manual moves not in DAT, authentic controller art. Exact alpha/CFG retained; all 290 PNG/CFG pairs validated. No new gameplay test.
+
 ## v1.0.4 - 2026-12-31
 - Five Neo Geo Art of Fighting revised instruction bezels: genuine SNK manual character art, arcade button graphics, original flyer and exact arcade-source scope; 37 Art of Fighting moves/rows, 86/90 Art of Fighting 2 base/hidden variant rows, 66 each AOF3 with nine super attacks, hidden-fighter rules preserved.
 - Exact alpha and CFG unchanged, 290 pairs verified across 16 systems. Neo Geo broader source-native review ongoing. Static art/source integrity not new cabinet testing.
