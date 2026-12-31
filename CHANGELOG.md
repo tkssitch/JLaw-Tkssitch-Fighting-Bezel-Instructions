@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.21 - 2026-12-31
+- World Heroes Perfect and Fight Fever: 138/50 source command rows, all scoped Ultimate/Super pairs and ABC extras, all nine Fight Fever Danger moves, correct secret/2P roster differences. Exact local game artwork and original control card; all 290 public pairs validated.
+
 ## v1.0.20 - 2026-12-31
 - World Heroes II and Jet: 140 displayed arcade moves each, all named specials and throws, selected character-specific unique rows, 14/16 rosters. Native original player cards in distinct print styles, corrected control/key distinctions. All 290 public pairs validate.
 
