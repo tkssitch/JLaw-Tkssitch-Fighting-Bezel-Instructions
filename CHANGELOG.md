@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.6 - 2026-12-31
+- Fatal Fury Special and Fatal Fury 3 updated with original SNK player art, all 15 and 10 standard arcade fighters, 73 and 82 named source rows, highlighted desperation/hidden finishers, and exact MVS hidden-move rules. Original alpha and CFG preserved; 290 pairs validated. Static QA only.
+
 ## v1.0.5 - 2026-12-31
 - Revised Fatal Fury and Fatal Fury 2 with source-native SNK art, 19/36 named command rows and all eight FF2 desperation moves. Regional inputs, two original manual moves not in DAT, authentic controller art. Exact alpha/CFG retained; all 290 PNG/CFG pairs validated. No new gameplay test.
 
