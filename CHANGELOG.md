@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.16 - 2026-12-31
+- Samurai Shodown V/Special/Perfect: 131/130/130 named command rows, original title and player art, full scoped weapon-flip/Overkill coverage and verified gameplay-equivalent Special move instructions for Perfect with distinct title band. 290 pairs validate; original openings and CFG intact.
+
 ## v1.0.15 - 2026-12-31
 - Samurai Shodown III/IV: 136/132 true dual-style command rows, all exact weapon-flip/followup inputs, original illustrated characters, VS-only Zankuro and IV No Contest. Corrected IV weapon-flip sequence using exact arcade source. 290 public pairs, original alpha and CFG verified.
 
