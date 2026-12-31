@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.4 - 2026-12-31
+- Five Neo Geo Art of Fighting revised instruction bezels: genuine SNK manual character art, arcade button graphics, original flyer and exact arcade-source scope; 37 Art of Fighting moves/rows, 86/90 Art of Fighting 2 base/hidden variant rows, 66 each AOF3 with nine super attacks, hidden-fighter rules preserved.
+- Exact alpha and CFG unchanged, 290 pairs verified across 16 systems. Neo Geo broader source-native review ongoing. Static art/source integrity not new cabinet testing.
+
 ## v1.0.3 - 2026-12-31
 - Refined 28 CPS2 and nine CPS3 fighting-entry bezels (37 total), using authentic Capcom player-manual art where present, exact arcade edition command references, native character art, sculpted input graphics and more readable game-specific material.
 - Expanded source-confirmed moves in Street Fighter Alpha (101), Super Street Fighter II (63), X-Men: Children of the Atom (105, previously 73), JoJo's Venture (116), Street Fighter III (85) and 2nd Impact (130). Large rosters prioritize verified supers, signature specials and variant rules instead of claiming exhaustive normals/combinations.
