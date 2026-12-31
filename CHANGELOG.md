@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.15 - 2026-12-31
+- Samurai Shodown III/IV: 136/132 true dual-style command rows, all exact weapon-flip/followup inputs, original illustrated characters, VS-only Zankuro and IV No Contest. Corrected IV weapon-flip sequence using exact arcade source. 290 public pairs, original alpha and CFG verified.
+
 ## v1.0.14 - 2026-12-31
 - Samurai Shodown I/II: authentic original player-card artwork, 91/130 source display rows including all I character throws and all II weapon-breaker/hidden/doll rows. 12/15 fighters, exact raised slash/kick glyphs, original gameplay openings and CFG; 290 public pairs validated.
 
