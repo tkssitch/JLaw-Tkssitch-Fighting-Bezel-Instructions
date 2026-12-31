@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.17 - 2026-12-31
+- Last Blade I/II and Hidden Characters V4: 145/142/142 source-scoped command rows, all DM/SDM/followups, I full specials, II shared Kotetsu and verified Speed/EX combo. Real original character and title art, authentic input glyphs and variant-specific title. 290 public pairs validated.
+
 ## v1.0.16 - 2026-12-31
 - Samurai Shodown V/Special/Perfect: 131/130/130 named command rows, original title and player art, full scoped weapon-flip/Overkill coverage and verified gameplay-equivalent Special move instructions for Perfect with distinct title band. 290 pairs validate; original openings and CFG intact.
 
