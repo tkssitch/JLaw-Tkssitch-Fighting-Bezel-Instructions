@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.18 - 2026-12-31
+- SVC Chaos MVS and PCB: 148 source display rows each across 32 fighters, all 76 DM and 36 Exceed inputs incl full chains and eight secret codes. Authentic original blue/gold printed cover and portraits; 290 public pairs validated, physical readability/gameplay pending.
+
 ## v1.0.17 - 2026-12-31
 - Last Blade I/II and Hidden Characters V4: 145/142/142 source-scoped command rows, all DM/SDM/followups, I full specials, II shared Kotetsu and verified Speed/EX combo. Real original character and title art, authentic input glyphs and variant-specific title. 290 public pairs validated.
 
