@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.26 - 2026-12-31
+- Kabuki Klash / Boss hack: 83/104 exact parent-source rows, actual named 8/12 selector portraits, clearly labeled original move reference for changed hack. Ragnagard full 115 named moves and all three native secret selection codes tested with A confirmation. Original instruction art, exact target geometry; 290 public pairs validate.
+
 ## v1.0.25 - 2026-12-31
 - Savage Reign: 73 source-known moves for 10 regular MVS fighters, authentic original weapon/character art. Kizuna and Kizuna 4-Way: 135 source rows each, 111 regular and 24 clearly labeled boss source references; unlock not locally verified. Original native control art, exact tag inputs, distinct four-player mode. 290 public pairs validate.
 
