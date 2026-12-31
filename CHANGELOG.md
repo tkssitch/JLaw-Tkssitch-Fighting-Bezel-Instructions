@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.11 - 2026-12-31
+- KOF98, Ratio and KOF99: 50/50/32 selectable forms, 112/112/113 named command rows; roster-wide source DM and linked rows with exact shared EX labels, specific ratio and secret-code rules. Native arcade print, original portraits; all 290 pairs verified, original screen openings unchanged.
+
 ## v1.0.10 - 2026-12-31
 - KOF96, KOF97 and Practice Mode: 27/35/35 playable entries, 122/123/123 scoped command rows and all previous super/follow-up rows, original SNK card and native portraits. Clearer Advanced/Extra rules and exact base MVS secrets (practice AES availability not tested); isolated KOF95 code contrast correction. 290 pairs validated, original openings/CFG preserved.
 
