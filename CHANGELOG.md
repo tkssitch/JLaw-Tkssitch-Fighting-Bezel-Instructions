@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.23 - 2026-12-31
+- Breakers and Breakers Revenge: all 106/131 source-known legal character moves, 8/10 playable identities including Revenge-only Saizo and selectable Bai-Hu, authentic original Visco source art with distinct printed styles. Original target geometry preserved; 290 public pairs validate.
+
 ## v1.0.22 - 2026-12-31
 - KOF2003 JAMMA PCB: 128 source-scoped instructions, exact original target opening. KOF2001 All Boss Plus: actual native selection artwork, 20 observed boss/alternate slots and 22 original base-name references, explicitly not a verified hack moveset. All 290 public pairs validated.
 
