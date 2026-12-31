@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.9 - 2026-12-31
+- KOF94, KOF94 Team Edit v1.4.2 and KOF95 updated using authentic SNK color player-card illustrations and per-title original arcade print. 115/115/130 named source rows and all prior DMs, exact team and hidden boss rules. Original alpha, CFG preserved; 290 pairs validated. Dense cards await cabinet reading-distance verification.
+
 ## v1.0.8 - 2026-12-31
 - Garou: Mark of the Wolves and the hidden-fighters edition: authentic 1999 gold player cards, 130 source command rows (17 more than before), all 14 named T.O.P. attacks, expanded conditional chains and correct S/P strength options. Real arcade boss selection codes in base only; unlocked variant distinct. 290 public pairs validate, original gameplay opening/CFG preserved; cabinet reading-distance test pending.
 
