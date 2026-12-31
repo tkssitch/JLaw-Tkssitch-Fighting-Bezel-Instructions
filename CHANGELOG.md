@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.8 - 2026-12-31
+- Garou: Mark of the Wolves and the hidden-fighters edition: authentic 1999 gold player cards, 130 source command rows (17 more than before), all 14 named T.O.P. attacks, expanded conditional chains and correct S/P strength options. Real arcade boss selection codes in base only; unlocked variant distinct. 290 public pairs validate, original gameplay opening/CFG preserved; cabinet reading-distance test pending.
+
 ## v1.0.7 - 2026-12-31
 - Real Bout trilogy: authentic SNK manual player art, 16/23/22 exact scoped roster entries, 121/125/126 named command rows, 15 more than the preceding designs and all selected S/P chains retained. Exact game openings/CFG and 290 public pairs verified. Dense instruction reading distance awaits playable cabinet testing.
 
