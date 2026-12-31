@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.19 - 2026-12-31
+- World Heroes I, Waku Waku 7 and Playable Bosses: 56/120/139 known source commands, all 8/7/9 fighters including the two hack-enabled bosses. Real original ADK ink artwork and native Sunsoft controls, two unknown source followups deliberately not invented. 290 public pairs validated.
+
 ## v1.0.18 - 2026-12-31
 - SVC Chaos MVS and PCB: 148 source display rows each across 32 fighters, all 76 DM and 36 Exceed inputs incl full chains and eight secret codes. Authentic original blue/gold printed cover and portraits; 290 public pairs validated, physical readability/gameplay pending.
 
