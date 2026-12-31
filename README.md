@@ -1,7 +1,7 @@
 <h1 align="center">JLAW TKSSITCH</h1>
 <h2 align="center">Fighting Bezel Instructions</h2>
 <p align="center"><strong>Arcade artwork with a purpose.</strong><br>Know the moves. Discover the secrets. Keep playing.</p>
-<p align="center"><b>303 curated fighting-game entries</b> &nbsp; | &nbsp; <b>16 arcade systems</b> &nbsp; | &nbsp; <b>RetroBat-ready</b></p>
+<p align="center"><b>290 curated fighting-game entries</b> &nbsp; | &nbsp; <b>16 arcade systems</b> &nbsp; | &nbsp; <b>RetroBat-ready</b></p>
 
 ## The project
 
@@ -23,7 +23,9 @@ Select an image to view the full-size PNG. The dark or transparent center is the
 
 ## What's included
 
-- **303 PNG and CFG pairs**: 299 custom instruction designs and four existing authentic instruction designs retained where appropriate.
+This is a strictly curated fight-focused arcade collection: genuine versus and arena fighters and ring combat. Side-scrolling beat-'em-ups, hack-and-slash, cooperative boss-rush and shooter or vehicle hybrids are excluded, even if a game has a secondary versus mode. Actual game mechanics matter more than a generic genre tag.
+
+- **290 PNG and CFG pairs**: 286 custom instruction designs and four existing authentic instruction designs retained where appropriate.
 - Exact system and arcade ROM basenames, including selected noteworthy variants.
 - Full or compact character move cards depending on roster size and readable space. Supers, finishers and fatalities take priority when space is limited.
 - Arcade-style button glyphs, directional and fluid-motion diagrams, and game-specific visual treatments.
@@ -36,15 +38,15 @@ Select an image to view the full-size PNG. The dark or transparent center is the
 
 | System | Bezels | System | Bezels |
 | --- | ---: | --- | ---: |
-| Atomiswave | 9 | CPS1 | 10 |
-| CPS2 | 29 | CPS3 | 9 |
-| FinalBurn Neo | 105 | Hikaru | 1 |
+| Atomiswave | 9 | CPS1 | 8 |
+| CPS2 | 28 | CPS3 | 9 |
+| FinalBurn Neo | 99 | Hikaru | 1 |
 | MAME | 3 | Sega Model 1 | 1 |
 | Sega Model 2 | 6 | Sega Model 3 | 3 |
-| Naomi | 19 | Naomi 2 | 2 |
-| Neo Geo | 68 | Hyper Neo Geo 64 | 4 |
+| Naomi | 16 | Naomi 2 | 2 |
+| Neo Geo | 67 | Hyper Neo Geo 64 | 4 |
 | PSX Arcade | 25 | Sega ST-V | 9 |
-| **Total** | **303** | **Systems** | **16** |
+| **Total** | **290** | **Systems** | **16** |
 
 Check the inventory for exact file names and game revisions. Other platforms or front ends may use a different overlay configuration format; direct compatibility has not been established for them.
 
@@ -87,7 +89,7 @@ To remove the optional set, select another decoration and remove only the `fight
 
 ### Quality and limits
 
-The initial 303-pair export was checked against the finalized local pack and a file-integrity inventory. The images and CFGs are static assets; this is not a claim that every move, game revision, emulator, or cabinet display has been gameplay-tested. Spot-tested corrections and known limitations should be recorded in future commits. Feedback on real cabinets is welcome.
+The current 290-pair release has been checked against a file-integrity inventory. The images and CFGs are static assets; this is not a claim that every move, game revision, emulator, or cabinet display has been gameplay-tested. Spot-tested corrections and known limitations should be recorded in future commits. Feedback on real cabinets is welcome.
 
 To validate the download locally with Python 3:
 

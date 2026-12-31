@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.3 - 2026-12-31
+- Refined 28 CPS2 and nine CPS3 fighting-entry bezels (37 total), using authentic Capcom player-manual art where present, exact arcade edition command references, native character art, sculpted input graphics and more readable game-specific material.
+- Expanded source-confirmed moves in Street Fighter Alpha (101), Super Street Fighter II (63), X-Men: Children of the Atom (105, previously 73), JoJo's Venture (116), Street Fighter III (85) and 2nd Impact (130). Large rosters prioritize verified supers, signature specials and variant rules instead of claiming exhaustive normals/combinations.
+- Corrected the fighting-only collection. Removed 13 non-fighting or hybrid entries from current public files (King of Dragons Boss Battles, Mega Man and Mega Man 2 boss challenges, Big Fight, Chanbara, Gun Master, Metamoqester, Monster Maulers, Street Smart, Gundam Federation vs Zeon, Ring Out 4x4, Spawn and King of the Monsters 2). Genuine versus fighters and ring combat remain. No need to download or copy any removed artwork to use this collection.
+- All 290 current PNG/CFG pairs across 16 systems validate; 286 custom artwork and four genuine instruction originals. Exact previous alpha and CFG preserved for all 37 changes. Static source/visual/hash QA, not new cabinet gameplay certification.
+
 ## v1.0.2 - 2026-12-31
 - Updated all ten curated CPS1 fighting entries (King of Dragons Boss Battles, Muscle Bomber Duo, Mega Man: Power Battle, SFII World Warrior, Champion Edition, Hyper Fighting, Mix, Rainbow, Zero CPS Changer and Slam Masters) with source-native illustrated instruction art and edition-specific verified move data.
 - Authentic original manual portraits/stickers and source-native controls replace repeated generic framing; exact original transparency and CFG retained. Expanded Hyper Fighting to 88 named instruction rows, Zero to 101 special/super rows, Muscle Bomber Duo to 64 archived exact-edition rows. Counts describe displayed source rows, not every possible combo.
