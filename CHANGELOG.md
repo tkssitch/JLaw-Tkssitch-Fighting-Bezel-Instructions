@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.22 - 2026-12-31
+- KOF2003 JAMMA PCB: 128 source-scoped instructions, exact original target opening. KOF2001 All Boss Plus: actual native selection artwork, 20 observed boss/alternate slots and 22 original base-name references, explicitly not a verified hack moveset. All 290 public pairs validated.
+
 ## v1.0.21 - 2026-12-31
 - World Heroes Perfect and Fight Fever: 138/50 source command rows, all scoped Ultimate/Super pairs and ABC extras, all nine Fight Fever Danger moves, correct secret/2P roster differences. Exact local game artwork and original control card; all 290 public pairs validated.
 
