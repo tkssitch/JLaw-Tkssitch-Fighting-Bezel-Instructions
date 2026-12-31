@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.20 - 2026-12-31
+- World Heroes II and Jet: 140 displayed arcade moves each, all named specials and throws, selected character-specific unique rows, 14/16 rosters. Native original player cards in distinct print styles, corrected control/key distinctions. All 290 public pairs validate.
+
 ## v1.0.19 - 2026-12-31
 - World Heroes I, Waku Waku 7 and Playable Bosses: 56/120/139 known source commands, all 8/7/9 fighters including the two hack-enabled bosses. Real original ADK ink artwork and native Sunsoft controls, two unknown source followups deliberately not invented. 290 public pairs validated.
 
