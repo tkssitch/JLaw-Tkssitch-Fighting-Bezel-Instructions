@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.24 - 2026-12-31
+- Matrimelee and Rage of the Dragons: 145/141 displayed source-scoped moves across 19/15 arcade roster identities, native original player/control artwork, secret codes and labeled meter/tag mechanics. Hidden Characters V2 uses clearly labeled parent move references; variant-specific commands and boss play remain unverified. Exact target geometry retained; 290 public pairs validate.
+
 ## v1.0.23 - 2026-12-31
 - Breakers and Breakers Revenge: all 106/131 source-known legal character moves, 8/10 playable identities including Revenge-only Saizo and selectable Bai-Hu, authentic original Visco source art with distinct printed styles. Original target geometry preserved; 290 public pairs validate.
 
