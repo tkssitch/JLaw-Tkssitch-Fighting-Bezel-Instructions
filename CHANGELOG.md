@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.7 - 2026-12-31
+- Real Bout trilogy: authentic SNK manual player art, 16/23/22 exact scoped roster entries, 121/125/126 named command rows, 15 more than the preceding designs and all selected S/P chains retained. Exact game openings/CFG and 290 public pairs verified. Dense instruction reading distance awaits playable cabinet testing.
+
 ## v1.0.6 - 2026-12-31
 - Fatal Fury Special and Fatal Fury 3 updated with original SNK player art, all 15 and 10 standard arcade fighters, 73 and 82 named source rows, highlighted desperation/hidden finishers, and exact MVS hidden-move rules. Original alpha and CFG preserved; 290 pairs validated. Static QA only.
 
