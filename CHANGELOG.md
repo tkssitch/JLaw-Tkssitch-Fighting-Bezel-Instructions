@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.12 - 2026-12-31
+- KOF2000: native 34 printed player portraits plus archived Kula identity; 126 displayed commands, all 82 DM/43 SDM sourced with exact shared-strength legend and secret/striker inputs. Original openings/CFG and 290 public pairs verified.
+
 ## v1.0.11 - 2026-12-31
 - KOF98, Ratio and KOF99: 50/50/32 selectable forms, 112/112/113 named command rows; roster-wide source DM and linked rows with exact shared EX labels, specific ratio and secret-code rules. Native arcade print, original portraits; all 290 pairs verified, original screen openings unchanged.
 
