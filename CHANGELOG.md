@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.28 - 2026-12-31
+- Voltage Fighter Gowcaizer, Karnov's Revenge, King of the Monsters, Ninja Master's. All 67 curated Neo Geo fighters reviewed/refreshed. Actual printed illustrations, 126/115 known character moves, shared monster controls and 154 Ninja character commands. Both Ninja Master's unlock sequences tested in silent native MAME; P2 final left, release final UP then C+D. 290 pairs validated.
+
+
 ## v1.0.27 - 2026-12-31
 - 3 Count Bout, Aggressors of Dark Kombat, Double Dragon (1995), Galaxy Fight: 151/124/98/75 complete source-known regular arcade character rows. Genuine game manual illustrations and printed button guides, exact charge and grapple conditions, native DD selectors. 290 public pairs validated.
 
