@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.27 - 2026-12-31
+- 3 Count Bout, Aggressors of Dark Kombat, Double Dragon (1995), Galaxy Fight: 151/124/98/75 complete source-known regular arcade character rows. Genuine game manual illustrations and printed button guides, exact charge and grapple conditions, native DD selectors. 290 public pairs validated.
+
+
 ## v1.0.26 - 2026-12-31
 - Kabuki Klash / Boss hack: 83/104 exact parent-source rows, actual named 8/12 selector portraits, clearly labeled original move reference for changed hack. Ragnagard full 115 named moves and all three native secret selection codes tested with A confirmation. Original instruction art, exact target geometry; 290 public pairs validate.
 
