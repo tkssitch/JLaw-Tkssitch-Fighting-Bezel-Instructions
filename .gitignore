@@ -1,0 +1,10 @@
+*.zip
+*.7z
+*.chd
+*.rom
+*.bin
+*.exe
+*.dll
+*.env
+*.log
+__pycache__/

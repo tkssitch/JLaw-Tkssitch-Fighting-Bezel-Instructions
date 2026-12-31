@@ -1,0 +1,16 @@
+atomiswave: 9
+cps1: 10
+cps2: 29
+cps3: 9
+fbneo: 105
+hikaru: 1
+mame: 3
+model1: 1
+model2: 6
+model3: 3
+naomi: 19
+naomi2: 2
+neogeo: 68
+neogeo64: 4
+psxarcade: 25
+segastv: 9
