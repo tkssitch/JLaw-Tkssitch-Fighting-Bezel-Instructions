@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.25 - 2026-12-31
+- Savage Reign: 73 source-known moves for 10 regular MVS fighters, authentic original weapon/character art. Kizuna and Kizuna 4-Way: 135 source rows each, 111 regular and 24 clearly labeled boss source references; unlock not locally verified. Original native control art, exact tag inputs, distinct four-player mode. 290 public pairs validate.
+
 ## v1.0.24 - 2026-12-31
 - Matrimelee and Rage of the Dragons: 145/141 displayed source-scoped moves across 19/15 arcade roster identities, native original player/control artwork, secret codes and labeled meter/tag mechanics. Hidden Characters V2 uses clearly labeled parent move references; variant-specific commands and boss play remain unverified. Exact target geometry retained; 290 public pairs validate.
 
