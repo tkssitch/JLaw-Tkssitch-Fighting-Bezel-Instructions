@@ -1,5 +1,8 @@
 # Changelog
 
+## Sega Model 2 and Model 3 - 2027-01-01
+- Last Bronx expanded from 43 to 76 selected arcade commands across all nine fighters; Dead or Alive and Fighting Vipers preserve roster moves and add verified arcade cabinet unlock conditions. Virtual-On and Oratorio Tangram updated with original game-native art and twin-stick diagrams. Five existing allowlisted entries updated; all 290 PNG/CFG pairs validated, no non-fighting additions. Static only.
+
 ## Virtua Fighter and Virtual-On Force - 2027-01-01
 - All eight VF fighters, 72 verified selected commands incl. 35 throws; P/K/G and position notation. Force original 2v2 arena instructions and wireframe art, existing entry only. 290 public pairs validated, static only.
 
