@@ -1,5 +1,8 @@
 # Changelog
 
+## Guilty Gear and The Rumble Fish - 2027-01-01
+- Guilty Gear X 1.5, Guilty Gear Isuka, The Rumble Fish and Naomi Guilty Gear X refreshed with source-checked arcade commands, native art and motion/button pictograms. 64/60/60/80 selected commands, all respective arcade rosters covered; exact full alpha, center and CFG. Static only.
+
 ## Virtua Fighter 4 Evolution - 2027-01-01
 - Retained 112 source-selected commands across all 15 fighters while improving original face visibility, arcade input symbols, context labels, source portraits and Evolution-specific rails. Exact geometry/CFG and 290-pair validation; no live testing.
 
