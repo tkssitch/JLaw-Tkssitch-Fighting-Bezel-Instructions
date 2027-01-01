@@ -1,5 +1,8 @@
 # Changelog
 
+## Fist of the North Star - 2027-01-01
+- Restyled command rails with exact 10-fighter arcade roster, 60 source-selected specials, supers and deadly attacks, motion guides and physical button symbols. Complete exhaustive command list not claimed. Exact center/alpha/CFG unchanged; static only.
+
 ## Virtua Fighter 4 arcade cartridge - 2027-01-01
 - Original world arcade roster, 13 fighters and 62 selected source-backed commands; game-matched art, clear individual button icons, context labels, exact unchanged gameplay opening and CFG. Static verification only.
 
