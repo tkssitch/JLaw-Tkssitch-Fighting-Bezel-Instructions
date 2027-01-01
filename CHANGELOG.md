@@ -1,5 +1,8 @@
 # Changelog
 
+## Marvel vs. Capcom 2 - 2027-01-01
+- One source-backed Hyper Combo per all 56 playable fighters, 28 Marvel and 28 Capcom, prioritized for narrow original rails, compact button/motion notation and team play. Original source stock frame restored in old overlay intrusion; entire gameplay aperture alpha, protected center and CFG preserved. All 290 pairs validated. Static only.
+
 ## Heavy Metal Geomatrix - 2027-01-01
 - Original Capcom arena artwork, game-specific armor textures, source-verified 1v1 and 2v2 cabinet connection and labeled arcade inputs. Full alpha, center and CFG unchanged, 290 public PNG/CFG pairs validated; static only.
 
