@@ -1,5 +1,8 @@
 # Changelog
 
+## Holosseum exact decal and holographic fighter correction - 2027-01-01
+- Four genuine native digitized fighters and all fifteen source-decal tricks, exact Quick/Fierce controls, 90/135 partial sweep and hold semantics, original hologram scene preserved. Full 290-pair public inventory validation PASS; source and static artwork review only.
+
 ## Dino Rex native dinosaur roster and 270-degree correction - 2027-01-01
 - Six genuine native dinosaur selector busts, all 22 previous exact arcade move rows, game-native stone and power-meter material, explicit 270-degree CCW from UP and charge/tap controls. Full 290-pair public inventory validation PASS; isolated source capture and static artwork review only.
 
