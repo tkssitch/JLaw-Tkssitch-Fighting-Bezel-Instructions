@@ -1,5 +1,8 @@
 # Changelog
 
+## Power Instinct native roster correction - 2027-01-01
+- Eight authentic arcade portraits, 35 exact prior move rows, original stock and logo, source cabinet button labels and true rotation diagrams. Full public 290-pair validation PASS; isolated selector capture and static review only.
+
 ## Holosseum exact decal and holographic fighter correction - 2027-01-01
 - Four genuine native digitized fighters and all fifteen source-decal tricks, exact Quick/Fierce controls, 90/135 partial sweep and hold semantics, original hologram scene preserved. Full 290-pair public inventory validation PASS; source and static artwork review only.
 
