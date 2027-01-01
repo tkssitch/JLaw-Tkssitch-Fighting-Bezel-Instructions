@@ -1,5 +1,8 @@
 # Changelog
 
+## Atomiswave dense roster artwork, including KOF XI - 2027-01-01
+- King of Fighters Neowave (43), Neo Geo Battle Coliseum (39), Samurai Shodown VI (40), KOF XI (38 arcade fighters including original secret roster, selected Leader Super per fighter). Exact arcade inputs/qualifiers and native flyer-grounded artwork; compact roster coverage rather than falsely claiming exhaustive moves. Whole alpha, protected center and CFG unchanged; static only.
+
 ## Naomi fighting native artwork and moves - 2027-01-01
 - Dead or Alive 2 Millennium (12 arcade fighters, 96 verified selected commands, prior 60); Capcom vs. SNK (33/66 vs prior 33); Project Justice (29/87 vs prior 58). Accurate source arcade rosters, condition-aware movement glyphs and native game art. Exact full alpha, protected center and original CFG verified; static only, not full exhaustive movesets.
 
