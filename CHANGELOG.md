@@ -1,5 +1,8 @@
 # Changelog
 
+## Mobile Suit Gundam and Dark Edge - 2027-01-01
+- Mobile Suit Gundam: original 1993 arcade selector grid and ten native headshots with 41 verified selected commands. Dark Edge: six arcade fighters, 20 selected moves, five signature moves prioritized, native portraits and distinct over/under/360 motion legend. All 290 existing public pairs validated; no new entries or CFG/alpha changes. Static/source/visual only.
+
 ## Eight expressive arcade fighter corrections - 2027-01-01
 - FinalBurn Neo Alien Challenge, Asura Blade, Best of Best preserve 183 verified command rows and prioritize available desperation/supers. Atomiswave FOTNS and Rumble Fish each 10 new arcade source rows; Samurai VI 40 documented entries, no invented 41st. PSX original SF EX and Plasma Sword arcade-specific roster and supers/Field effects. 290 existing fighting-only pairs validated; original geometry unchanged, gameplay untested.
 
