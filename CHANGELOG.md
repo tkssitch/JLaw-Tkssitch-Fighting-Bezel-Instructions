@@ -1,5 +1,8 @@
 # Changelog
 
+## Dragon Ball Z V.R.V.S. full-rotation correction - 2027-01-01
+- Five exact selectable fighters, all ten arcade specials with full-circle CW/CCW counts and held/sequential input distinctions. Actual native ki-gauge and original stock art preserved. Full 290-pair public inventory validation PASS; source and static artwork review only.
+
 ## Galactic Warriors and Bubble System native corrections - 2027-01-01
 - Two existing direct arena fighter variants: actual native robot selector sprites and weapon HUD, metallic dimensional control console and original scene preserved. Exact board-specific warm-up note. Full public 290-pair inventory validation PASS; source and static artwork review, no physical gameplay claim.
 
