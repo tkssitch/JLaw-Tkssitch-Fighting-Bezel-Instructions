@@ -1,5 +1,8 @@
 # Changelog
 
+## Astra SuperStars native visual refinement - 2027-01-01
+- Refined the existing ST-V fighting bezel with eight arcade source character icons, dimensional star controls, and readable native recovery banners. Exact geometry and existing allowlist verified (290 PNG/CFG pairs). No non-versus titles added; no gameplay test.
+
 ## Astra SuperStars - 2027-01-01
 - All eight authentic roster icons, shared Star Specials and Power Up commands, source-confirmed recovery inputs and native star imagery. Original developers designed common special commands; no invented individual combo lists. Exact alpha/CFG and all 290 public pairs verified, static only.
 
