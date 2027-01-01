@@ -155,3 +155,5 @@
 - 2027-01-01: Rival Schools arcade 18 fighters, 121 selected rows, team-up and unlocks; Guilty Gear Isuka 20 fighters/80 commands, X1.5 16/80, KOF NeoWave 43 selected Desperation Moves. Native visuals and contrast refined; static verified.
 
 - 2027-01-01: Six existing versus-fighter entries refined: Dan-Ku-Ga, Kaiser Knuckle, Dragon Master, Martial Masters (260 move rows, 45 finishers/supers), Psychic Force (disputed input annotated) and Virtual-On (true 1v1 arena fighter, native twin sticks). More readable distinct motion arcs and accurate native controls; static verified.
+
+- 2027-01-01: Toukon Retsuden 3 arcade: confirmed official Namco 20-wrestler red standing-gauge commands, 120 rows including 40 additional holds/submissions, native rope-themed control art. Scope is standing red gauge, not entire move library. Static verified.
