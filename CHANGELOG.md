@@ -1,5 +1,8 @@
 # Changelog
 
+## Naomi ring and arena fighting - 2027-01-01
+- WWF Royal Rumble: original Sega arcade manual confirmed grapple/support and Rumble rules, stocked finishers and six existing named examples; real native ring artwork and portraits. Virtual-On Oratorio Tangram Ver. 5.66: exact dual-stick actions, molded arcade grip and mechanical gimbal graphics in the original blue/orange model display style. Full alpha, guarded gameplay center and CFG unchanged. Static-only validation; no claim of exhaustive per-character moves.
+
 ## Naomi fighter-specific command and native art revisions - 2027-01-01
 - Akatsuki Blitzkampf Ausf. Achse: 13 documented characters, 58 verified rows including all documented final actions and qualifiers. Toy Fighter: nine fighters, 28 verified selected rows and five shared inputs; source limitations identified, no invented moves. Melty Blood Actress Again Version A: exact Moon mechanics, super conditions, battle commands and native input labels; complete individual move lists source-limited. Exact whole alpha, original protected center and CFG preserved; static not live cabinet testing.
 
