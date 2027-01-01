@@ -1,5 +1,8 @@
 # Changelog
 
+## Astra SuperStars - 2027-01-01
+- All eight authentic roster icons, shared Star Specials and Power Up commands, source-confirmed recovery inputs and native star imagery. Original developers designed common special commands; no invented individual combo lists. Exact alpha/CFG and all 290 public pairs verified, static only.
+
 ## Sega Model 2 and Model 3 - 2027-01-01
 - Last Bronx expanded from 43 to 76 selected arcade commands across all nine fighters; Dead or Alive and Fighting Vipers preserve roster moves and add verified arcade cabinet unlock conditions. Virtual-On and Oratorio Tangram updated with original game-native art and twin-stick diagrams. Five existing allowlisted entries updated; all 290 PNG/CFG pairs validated, no non-fighting additions. Static only.
 
