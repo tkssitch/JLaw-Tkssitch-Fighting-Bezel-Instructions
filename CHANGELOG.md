@@ -1,5 +1,9 @@
 # Changelog
 
+## Gundam EX Revue exact selector and motion correction - 2027-01-01
+- 14 actual native roster portraits including two time-release suits; corrected DOM / standard and Char Z'Gok portrait mapping using exact arcade selector captures. 57 source-selected rows retained, 17 curved sequences clarified, longer sequence and contrast enhanced; original large stock Gundam remains visible. Frozen geometry/stock/manifest verified; no physical gameplay claim.
+
+
 ## Atomiswave fighter motion corrections - 2027-01-01
 - KOF XI and Neo Geo Battle Coliseum: 38 arcade Leader Supers and 39 selected Desperation Moves respectively, corrected true quarter/half-circle geometry, start dots, motion legend and improved native art visibility. Exact source-selected input rows preserved; some long names visually abbreviated. Static geometry and source/visual review only.
 
