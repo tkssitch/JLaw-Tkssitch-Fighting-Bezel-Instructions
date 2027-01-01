@@ -1,5 +1,8 @@
 # Changelog
 
+## Galactic Warriors and Bubble System native corrections - 2027-01-01
+- Two existing direct arena fighter variants: actual native robot selector sprites and weapon HUD, metallic dimensional control console and original scene preserved. Exact board-specific warm-up note. Full public 290-pair inventory validation PASS; source and static artwork review, no physical gameplay claim.
+
 ## Gundam EX Revue exact selector and motion correction - 2027-01-01
 - 14 actual native roster portraits including two time-release suits; corrected DOM / standard and Char Z'Gok portrait mapping using exact arcade selector captures. 57 source-selected rows retained, 17 curved sequences clarified, longer sequence and contrast enhanced; original large stock Gundam remains visible. Frozen geometry/stock/manifest verified; no physical gameplay claim.
 
