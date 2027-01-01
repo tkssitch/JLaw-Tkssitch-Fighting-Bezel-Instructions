@@ -1,5 +1,8 @@
 # Changelog
 
+## Virtua Fighter 4 arcade cartridge - 2027-01-01
+- Original world arcade roster, 13 fighters and 62 selected source-backed commands; game-matched art, clear individual button icons, context labels, exact unchanged gameplay opening and CFG. Static verification only.
+
 ## v1.0.28 - 2026-12-31
 - Voltage Fighter Gowcaizer, Karnov's Revenge, King of the Monsters, Ninja Master's. All 67 curated Neo Geo fighters reviewed/refreshed. Actual printed illustrations, 126/115 known character moves, shared monster controls and 154 Ninja character commands. Both Ninja Master's unlock sequences tested in silent native MAME; P2 final left, release final UP then C+D. 290 pairs validated.
 
