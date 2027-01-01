@@ -1,5 +1,8 @@
 # Changelog
 
+## Gogetsuji Legends native roster and team role correction - 2027-01-01
+- All eighteen native arcade portraits, 73 selected move rows, distinct motion arcs, exact Chuck secret unlock and team roles. Source-confirmed conditions and native bronze artwork. Full public 290-pair validation PASS; isolated selection capture and static review only.
+
 ## Power Instinct 2 native roster correction - 2027-01-01
 - Thirteen actual arcade portraits, 78 prior source-confirmed moves and transformation/Stress rules, distinct directional arcs, original game art retained. Full public 290-pair validator PASS; isolated native capture and static review only.
 
