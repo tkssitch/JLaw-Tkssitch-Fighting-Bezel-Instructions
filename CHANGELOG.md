@@ -1,5 +1,8 @@
 # Changelog
 
+## Power Instinct 2 native roster correction - 2027-01-01
+- Thirteen actual arcade portraits, 78 prior source-confirmed moves and transformation/Stress rules, distinct directional arcs, original game art retained. Full public 290-pair validator PASS; isolated native capture and static review only.
+
 ## Power Instinct native roster correction - 2027-01-01
 - Eight authentic arcade portraits, 35 exact prior move rows, original stock and logo, source cabinet button labels and true rotation diagrams. Full public 290-pair validation PASS; isolated selector capture and static review only.
 
