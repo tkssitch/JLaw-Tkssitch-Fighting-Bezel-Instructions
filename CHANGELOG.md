@@ -1,5 +1,8 @@
 # Changelog
 
+## Dino Rex native dinosaur roster and 270-degree correction - 2027-01-01
+- Six genuine native dinosaur selector busts, all 22 previous exact arcade move rows, game-native stone and power-meter material, explicit 270-degree CCW from UP and charge/tap controls. Full 290-pair public inventory validation PASS; isolated source capture and static artwork review only.
+
 ## Dragon Ball Z V.R.V.S. full-rotation correction - 2027-01-01
 - Five exact selectable fighters, all ten arcade specials with full-circle CW/CCW counts and held/sequential input distinctions. Actual native ki-gauge and original stock art preserved. Full 290-pair public inventory validation PASS; source and static artwork review only.
 
