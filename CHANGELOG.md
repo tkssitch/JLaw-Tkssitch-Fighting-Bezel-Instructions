@@ -1,5 +1,8 @@
 # Changelog
 
+## Heavy Metal Geomatrix - 2027-01-01
+- Original Capcom arena artwork, game-specific armor textures, source-verified 1v1 and 2v2 cabinet connection and labeled arcade inputs. Full alpha, center and CFG unchanged, 290 public PNG/CFG pairs validated; static only.
+
 ## Naomi ring and arena fighting - 2027-01-01
 - WWF Royal Rumble: original Sega arcade manual confirmed grapple/support and Rumble rules, stocked finishers and six existing named examples; real native ring artwork and portraits. Virtual-On Oratorio Tangram Ver. 5.66: exact dual-stick actions, molded arcade grip and mechanical gimbal graphics in the original blue/orange model display style. Full alpha, guarded gameplay center and CFG unchanged. Static-only validation; no claim of exhaustive per-character moves.
 
