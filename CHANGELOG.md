@@ -1,5 +1,8 @@
 # Changelog
 
+## Virtua Fighter 4 Evolution - 2027-01-01
+- Retained 112 source-selected commands across all 15 fighters while improving original face visibility, arcade input symbols, context labels, source portraits and Evolution-specific rails. Exact geometry/CFG and 290-pair validation; no live testing.
+
 ## Fist of the North Star - 2027-01-01
 - Restyled command rails with exact 10-fighter arcade roster, 60 source-selected specials, supers and deadly attacks, motion guides and physical button symbols. Complete exhaustive command list not claimed. Exact center/alpha/CFG unchanged; static only.
 
