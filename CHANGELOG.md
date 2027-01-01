@@ -151,3 +151,5 @@
 - Static asset integrity checked; physical gameplay tests remain separate.
 
 - 2027-01-01: Original arcade Street Fighter EX2 USA: 18 fighters, 122 selected arcade commands, native printed art and corrected Nanase/Vega inputs; static verified.
+
+- 2027-01-01: Rival Schools arcade 18 fighters, 121 selected rows, team-up and unlocks; Guilty Gear Isuka 20 fighters/80 commands, X1.5 16/80, KOF NeoWave 43 selected Desperation Moves. Native visuals and contrast refined; static verified.
