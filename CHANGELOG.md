@@ -153,3 +153,5 @@
 - 2027-01-01: Original arcade Street Fighter EX2 USA: 18 fighters, 122 selected arcade commands, native printed art and corrected Nanase/Vega inputs; static verified.
 
 - 2027-01-01: Rival Schools arcade 18 fighters, 121 selected rows, team-up and unlocks; Guilty Gear Isuka 20 fighters/80 commands, X1.5 16/80, KOF NeoWave 43 selected Desperation Moves. Native visuals and contrast refined; static verified.
+
+- 2027-01-01: Six existing versus-fighter entries refined: Dan-Ku-Ga, Kaiser Knuckle, Dragon Master, Martial Masters (260 move rows, 45 finishers/supers), Psychic Force (disputed input annotated) and Virtual-On (true 1v1 arena fighter, native twin sticks). More readable distinct motion arcs and accurate native controls; static verified.
