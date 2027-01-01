@@ -149,3 +149,5 @@
 - Initial curated fighting-only collection: 303 matching PNG/CFG pairs across 16 systems.
 - 299 custom instruction designs and 4 retained authentic instructions.
 - Static asset integrity checked; physical gameplay tests remain separate.
+
+- 2027-01-01: Original arcade Street Fighter EX2 USA: 18 fighters, 122 selected arcade commands, native printed art and corrected Nanase/Vega inputs; static verified.
