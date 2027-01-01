@@ -1,5 +1,8 @@
 # Changelog
 
+## Fighting Layer and Heaven's Gate source correction - 2027-01-01
+- Fighting Layer corrects prior misattributed arcade moves across 15 fighters, 111 source-selected commands and 35 Barrage Blows. Heaven's Gate all 11 arcade fighters including three hidden unlocks and 106 selected rows, 26 release/follow-ups, original controls and source portraits. 290 existing fighting-only pairs validated, no gameplay claim.
+
 ## CPS3 and PSX Arcade expressive redesigns - 2027-01-01
 - Red Earth 41 source-verifiable move rows in native illustrated book styling, SF EX Plus / EX2 Plus exact arcade roster and selected commands, Star Gladiator 11 roster including all Plasma Finals and 64 source specials. 290 existing public pairs statically verified; no new nonfighters or gameplay-testing claim.
 
