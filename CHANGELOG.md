@@ -1,5 +1,9 @@
 # Changelog
 
+## Atomiswave fighter motion corrections - 2027-01-01
+- KOF XI and Neo Geo Battle Coliseum: 38 arcade Leader Supers and 39 selected Desperation Moves respectively, corrected true quarter/half-circle geometry, start dots, motion legend and improved native art visibility. Exact source-selected input rows preserved; some long names visually abbreviated. Static geometry and source/visual review only.
+
+
 ## Four FBNeo fighter motion/readability corrections - 2027-01-01
 - Jackie Chan, Fists of Fire, Knuckle Heads and Avengers in Galactic Storm: larger, differentiated motion sweeps and native instruction styling. Original selected commands, gameplay openings and CFGs preserved. Fighting-only inventory verified; static and visual review, not physical gameplay testing.
 
