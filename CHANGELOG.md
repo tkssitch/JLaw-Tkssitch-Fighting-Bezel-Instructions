@@ -1,5 +1,8 @@
 # Changelog
 
+## Virtua Fighter and Virtual-On Force - 2027-01-01
+- All eight VF fighters, 72 verified selected commands incl. 35 throws; P/K/G and position notation. Force original 2v2 arena instructions and wireframe art, existing entry only. 290 public pairs validated, static only.
+
 ## Marvel vs. Capcom 2 - 2027-01-01
 - One source-backed Hyper Combo per all 56 playable fighters, 28 Marvel and 28 Capcom, prioritized for narrow original rails, compact button/motion notation and team play. Original source stock frame restored in old overlay intrusion; entire gameplay aperture alpha, protected center and CFG preserved. All 290 pairs validated. Static only.
 
