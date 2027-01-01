@@ -1,5 +1,8 @@
 # Changelog
 
+## Naomi fighter-specific command and native art revisions - 2027-01-01
+- Akatsuki Blitzkampf Ausf. Achse: 13 documented characters, 58 verified rows including all documented final actions and qualifiers. Toy Fighter: nine fighters, 28 verified selected rows and five shared inputs; source limitations identified, no invented moves. Melty Blood Actress Again Version A: exact Moon mechanics, super conditions, battle commands and native input labels; complete individual move lists source-limited. Exact whole alpha, original protected center and CFG preserved; static not live cabinet testing.
+
 ## Atomiswave dense roster artwork, including KOF XI - 2027-01-01
 - King of Fighters Neowave (43), Neo Geo Battle Coliseum (39), Samurai Shodown VI (40), KOF XI (38 arcade fighters including original secret roster, selected Leader Super per fighter). Exact arcade inputs/qualifiers and native flyer-grounded artwork; compact roster coverage rather than falsely claiming exhaustive moves. Whole alpha, protected center and CFG unchanged; static only.
 
