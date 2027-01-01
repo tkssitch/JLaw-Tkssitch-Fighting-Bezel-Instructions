@@ -1,5 +1,8 @@
 # Changelog
 
+## Naomi fighting native artwork and moves - 2027-01-01
+- Dead or Alive 2 Millennium (12 arcade fighters, 96 verified selected commands, prior 60); Capcom vs. SNK (33/66 vs prior 33); Project Justice (29/87 vs prior 58). Accurate source arcade rosters, condition-aware movement glyphs and native game art. Exact full alpha, protected center and original CFG verified; static only, not full exhaustive movesets.
+
 ## Guilty Gear and The Rumble Fish - 2027-01-01
 - Guilty Gear X 1.5, Guilty Gear Isuka, The Rumble Fish and Naomi Guilty Gear X refreshed with source-checked arcade commands, native art and motion/button pictograms. 64/60/60/80 selected commands, all respective arcade rosters covered; exact full alpha, center and CFG. Static only.
 
