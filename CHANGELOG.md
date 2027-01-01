@@ -157,3 +157,5 @@
 - 2027-01-01: Six existing versus-fighter entries refined: Dan-Ku-Ga, Kaiser Knuckle, Dragon Master, Martial Masters (260 move rows, 45 finishers/supers), Psychic Force (disputed input annotated) and Virtual-On (true 1v1 arena fighter, native twin sticks). More readable distinct motion arcs and accurate native controls; static verified.
 
 - 2027-01-01: Toukon Retsuden 3 arcade: confirmed official Namco 20-wrestler red standing-gauge commands, 120 rows including 40 additional holds/submissions, native rope-themed control art. Scope is standing red gauge, not entire move library. Static verified.
+
+- 2027-01-01: KOF '98 Ultimate Match HERO arcade source hold resolved: 59 selectable base/EX/Awakened forms with verified signature Desperation Moves, 43 genuine portrait badges, true 90/180 motion glyphs and mode key; five cheat-only boss forms excluded. Static verified.
