@@ -1,5 +1,8 @@
 # Changelog
 
+## Eight expressive arcade fighter corrections - 2027-01-01
+- FinalBurn Neo Alien Challenge, Asura Blade, Best of Best preserve 183 verified command rows and prioritize available desperation/supers. Atomiswave FOTNS and Rumble Fish each 10 new arcade source rows; Samurai VI 40 documented entries, no invented 41st. PSX original SF EX and Plasma Sword arcade-specific roster and supers/Field effects. 290 existing fighting-only pairs validated; original geometry unchanged, gameplay untested.
+
 ## Fighting Layer and Heaven's Gate source correction - 2027-01-01
 - Fighting Layer corrects prior misattributed arcade moves across 15 fighters, 111 source-selected commands and 35 Barrage Blows. Heaven's Gate all 11 arcade fighters including three hidden unlocks and 106 selected rows, 26 release/follow-ups, original controls and source portraits. 290 existing fighting-only pairs validated, no gameplay claim.
 
