@@ -1,5 +1,9 @@
 # Changelog
 
+## Four FBNeo fighter motion/readability corrections - 2027-01-01
+- Jackie Chan, Fists of Fire, Knuckle Heads and Avengers in Galactic Storm: larger, differentiated motion sweeps and native instruction styling. Original selected commands, gameplay openings and CFGs preserved. Fighting-only inventory verified; static and visual review, not physical gameplay testing.
+
+
 ## Mobile Suit Gundam and Dark Edge - 2027-01-01
 - Mobile Suit Gundam: original 1993 arcade selector grid and ten native headshots with 41 verified selected commands. Dark Edge: six arcade fighters, 20 selected moves, five signature moves prioritized, native portraits and distinct over/under/360 motion legend. All 290 existing public pairs validated; no new entries or CFG/alpha changes. Static/source/visual only.
 
