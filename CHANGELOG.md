@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo priority batch 03: enhanced sweeping motion - 2027-01-02
+- Affected artwork: [doubledr.png](decorations/fighting_instructions/games/neogeo/doubledr.png), [wh1.png](decorations/fighting_instructions/games/neogeo/wh1.png)
+- Larger distinct quarter/half-circle sweeps (154 recorded commands unchanged); intact stock/CFG/alpha/center, full 289 public-pair validation PASS. No cabinet test.
+
 ## Neo Geo priority redesign batch 02 - 2027-01-02
 - Affected artwork: [wh1.png](decorations/fighting_instructions/games/neogeo/wh1.png)
 - World Heroes: eight MVS fighters, all 56 recorded moves, bold quarter-circle and distinct 360 paths, native ADK leaflet and original title. 289 public PNG/CFG pairs validated; cabinet play pending.
