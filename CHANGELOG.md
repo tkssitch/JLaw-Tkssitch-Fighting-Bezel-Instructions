@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo priority batch 09: Art of Fighting - 2027-01-02
+- Affected artwork: [aof.png](decorations/fighting_instructions/games/neogeo/aof.png), [aof2.png](decorations/fighting_instructions/games/neogeo/aof2.png), [aof2bh.png](decorations/fighting_instructions/games/neogeo/aof2bh.png), [aof3.png](decorations/fighting_instructions/games/neogeo/aof3.png), [aof3bh.png](decorations/fighting_instructions/games/neogeo/aof3bh.png)
+- All five arcade editions with 345 originally recorded command rows, exact spirit and secret variants, approved joystick-ball arrows and original art. 289 public pairs validated.
+
 ## Neo Geo priority batch 08 - World Heroes family - 2027-01-02
 - Affected artwork: [wh2.png](decorations/fighting_instructions/games/neogeo/wh2.png), [wh2j.png](decorations/fighting_instructions/games/neogeo/wh2j.png), [whp.png](decorations/fighting_instructions/games/neogeo/whp.png)
 - 418 recorded selected command rows across three original arcade revisions; approved joystick-ball glyphs, original titles and Perfect secret select. 289 public pairs validated.
