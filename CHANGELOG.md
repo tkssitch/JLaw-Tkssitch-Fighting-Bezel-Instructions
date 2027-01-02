@@ -1,5 +1,8 @@
 # Changelog
 
+## Master's Fury native selector and power-gauge correction - 2027-01-01
+- All ten original arcade portraits and 67 source-selected move rows, native power meter, true motion and charge diagrams, original artwork retained. Full public 290-pair validation PASS; isolated selector capture and static review only.
+
 ## The Killing Blade Plus native roster and secret-chain correction - 2027-01-01
 - Fourteen exact arcade portraits, 68 move rows, source-correct Twin Tartars chain IV and Jin Lun follow-up, all four chains and Plus team rules, enlarged tangible controls and directional key. Full public 290-pair validation PASS; isolated native selection and static review only.
 
