@@ -1,5 +1,8 @@
 # Changelog
 
+## Champion Wrestler native Taito flyer correction - 2027-01-01
+- Genuine 1989 Taito flyer blue period print, eight native portraits and all 16 prior signature examples, original two-button controls, contextual grapples and weapons, native power HUD and precise match decisions. Entire top and major stock faces exposed. No fabricated per-signature commands. Frozen and 289 public-pair validation PASS.
+
 ## Blazing Tornado native ring canvas correction - 2027-01-01
 - Eight genuine arcade selector portraits, all 24 prior selected front-grapple power moves, explicit neutral/direction and mashing, numbered light/power/run-pin controls. Native ring canvas, blue turnbuckles, orange ropes and yellow lettering preserve the original wrestler art and expose the buried throw sprite. No Saturn-only special/unlock substitutions. Frozen and 289 public-pair validation PASS.
 
