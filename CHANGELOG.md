@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo batch 13 - Garou and bosses edition - 2027-01-02
+- Affected artwork: [garou.png](decorations/fighting_instructions/games/neogeo/garou.png), [garoubs.png](decorations/fighting_instructions/games/neogeo/garoubs.png)
+- 260 recorded rows, 14-fighter roster, distinct boss conditions, original stock title, native gold print and updated joystick-ball pictograms. 289 public pairs validated.
+
 ## Neo Geo batch 12 - Real Bout trilogy - 2027-01-02
 - Affected artwork: [rbff1.png](decorations/fighting_instructions/games/neogeo/rbff1.png), [rbffspec.png](decorations/fighting_instructions/games/neogeo/rbffspec.png), [rbff2.png](decorations/fighting_instructions/games/neogeo/rbff2.png)
 - 372 previously recorded rows, EX/Alfred constraints, distinct game titles and portrait cards, corrected motion symbols. 289 public pairs validated.
