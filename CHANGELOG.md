@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo priority redesign batch 02 - 2027-01-02
+- Affected artwork: [wh1.png](decorations/fighting_instructions/games/neogeo/wh1.png)
+- World Heroes: eight MVS fighters, all 56 recorded moves, bold quarter-circle and distinct 360 paths, native ADK leaflet and original title. 289 public PNG/CFG pairs validated; cabinet play pending.
+
 ## Neo Geo priority redesign batch 01 - 2027-01-02
 - Affected artwork: [doubledr.png](decorations/fighting_instructions/games/neogeo/doubledr.png)
 - Double Dragon '95: ten MVS fighters, 98 retained exact command rows, clearer start/end arrows, attack button definitions and meter conditions. Original title, exact alpha/CFG and center retained. 289 public PNG/CFG pairs validated; cabinet play pending.
