@@ -1,5 +1,8 @@
 # Changelog
 
+## Whole-pack visual correction batch 47 - 2027-01-01
+- VS Gong Fight: source-checked 4-way, two-button arcade boxing, knockout clock, authentic score/energy/damage display and native arena composition. Exact stock geometry preserved; validated 289 pairs.
+
 ## Ring Rage 2.3O championship belt correction - 2027-01-01
 - Six standard fighters and two restricted bosses, eight actual arcade/flyer portraits, all 24 prior selected commands, native POWER UP pictogram, distinct grapple, run, downed and stomp context. Tournament/Battle Royal/Extra restrictions and full original artwork preserved in leather/gold belt composition. Frozen and 289 public-pair validation PASS.
 
