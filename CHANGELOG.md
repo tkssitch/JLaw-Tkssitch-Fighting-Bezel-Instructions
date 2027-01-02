@@ -1,5 +1,8 @@
 # Changelog
 
+## Spectral vs Generation V201 native roster correction - 2027-01-01
+- Twelve genuine arcade selector portraits, all 98 prior curated moves and twelve Lv3 finishers, exact arcade tutorial red A/yellow B/green C/blue D instead of previous palette, unambiguous choice/combination, repeated quarter and half-circle paths, exact near/hold/conditional mechanics. Gold native HUD spirit-blade composition; frozen geometry/stock/manifest and public 290 validation PASS. Static and isolated emulator source checks only.
+
 ## Superior Soldiers native selector and motion correction - 2027-01-01
 - Seven authentic arcade portraits, all 40 previously verified rows, separate direct 90-degree curves and enlarged three-step dragon-punch paths; US Moon Slash punch retained, not Japanese kick. Original stock title/Arabian Moon/Busido exposed, native selector teal-magenta etched rail styling. Frozen geometry/stock/manifest and public 290-pair validation PASS; no physical gameplay claim.
 
