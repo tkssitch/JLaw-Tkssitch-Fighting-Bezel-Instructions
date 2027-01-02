@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo priority batch 04: Fight Fever - 2027-01-02
+- Affected artwork: [fightfev.png](decorations/fighting_instructions/games/neogeo/fightfev.png)
+- 50 exact recorded command rows; explicit flashing-life danger moves in separate enlarged lines, distinct quarter/half arcs and original Viccom art. 289 public pairs validated.
+
 ## Neo Geo priority batch 03: enhanced sweeping motion - 2027-01-02
 - Affected artwork: [doubledr.png](decorations/fighting_instructions/games/neogeo/doubledr.png), [wh1.png](decorations/fighting_instructions/games/neogeo/wh1.png)
 - Larger distinct quarter/half-circle sweeps (154 recorded commands unchanged); intact stock/CFG/alpha/center, full 289 public-pair validation PASS. No cabinet test.
