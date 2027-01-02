@@ -1,5 +1,8 @@
 # Changelog
 
+## Shogun Warriors native selector and neutral-input correction - 2027-01-01
+- Eight actual arcade portraits and 64 source-selected commands, Kappa punch-only spin and exact neutral releases, real four-button grapple alternatives, original red fan retained. Full public 290-pair validation PASS; isolated selection and static review only.
+
 ## Rabbit native spirit and motion correction - 2027-01-01
 - Eight authentic arcade portraits, 48 exact move rows, native BEAST meter and spirit/orb rules, distinct 90/135/180/360 motion diagrams and physical control glyphs. Full public 290-pair validation PASS; isolated selector and static review only.
 
