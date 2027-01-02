@@ -1,5 +1,8 @@
 # Changelog
 
+## Rabbit native spirit and motion correction - 2027-01-01
+- Eight authentic arcade portraits, 48 exact move rows, native BEAST meter and spirit/orb rules, distinct 90/135/180/360 motion diagrams and physical control glyphs. Full public 290-pair validation PASS; isolated selector and static review only.
+
 ## Mutant Fighter World EM-5 native grapple correction - 2027-01-01
 - Eight actual arcade wrestler portraits, 96 distinct source-selected move rows, actual gauge, directional grip moves, grounded actions and clear A/B state cues. Full public 290-pair validation PASS; source and static artwork review only.
 
