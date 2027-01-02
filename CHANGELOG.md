@@ -1,5 +1,8 @@
 # Changelog
 
+## Blazing Tornado native ring canvas correction - 2027-01-01
+- Eight genuine arcade selector portraits, all 24 prior selected front-grapple power moves, explicit neutral/direction and mashing, numbered light/power/run-pin controls. Native ring canvas, blue turnbuckles, orange ropes and yellow lettering preserve the original wrestler art and expose the buried throw sprite. No Saturn-only special/unlock substitutions. Frozen and 289 public-pair validation PASS.
+
 ## Versus-only scope correction - Ultraman - 2027-01-01
 - Removed only the Ultraman (Japan) pair from public inventory because the original arcade is one simultaneous player with alternating turns against CPU monsters. The corrected artwork and CFG remain in the private full collection and local optional pack. 289 remaining pairs in 16 systems validate, 285 custom and four authentic.
 
