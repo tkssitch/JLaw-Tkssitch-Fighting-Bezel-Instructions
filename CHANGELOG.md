@@ -1,5 +1,8 @@
 # Changelog
 
+## Solitary Fighter native dossier correction - 2027-01-01
+- All six exact arcade portraits and twelve signature commands; original notebook-derived leather/cream pages, dimensional three-button controls, simultaneous vs double-tap legend, close throw and Ben Smith guard exception, actual title and faces preserved. Frozen geometry/stock/manifest and full public 290-pair validation PASS. No physical gameplay claim.
+
 ## Shanghai Kid exact native tutorial direction correction - 2027-01-01
 - Original tutorial sprite diagrams, exact high/mid/low block vs diagonal attack joystick vectors, RUSH and simultaneous punch/kick special cues. Original ring and character preserved. Full public 290-pair validation PASS; no physical gameplay claim.
 
