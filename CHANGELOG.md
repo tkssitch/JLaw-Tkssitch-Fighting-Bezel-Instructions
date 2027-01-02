@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo batch 11 - Fatal Fury family - 2027-01-02
+- Affected artwork: [fatfury1.png](decorations/fighting_instructions/games/neogeo/fatfury1.png), [fatfury2.png](decorations/fighting_instructions/games/neogeo/fatfury2.png), [fatfursp.png](decorations/fighting_instructions/games/neogeo/fatfursp.png), [fatfury3.png](decorations/fighting_instructions/games/neogeo/fatfury3.png)
+- Four distinct MVS games, 210 recorded rows, original titles and art, exact region/charge/plane/desperation distinctions. Corrected clockwise 360 and full 289 public pairs validated.
+
 ## Neo Geo batch 10 - clockwise 360 motion correction - 2027-01-02
 - Affected artwork: [wh1.png](decorations/fighting_instructions/games/neogeo/wh1.png), [breakers.png](decorations/fighting_instructions/games/neogeo/breakers.png), [breakrev.png](decorations/fighting_instructions/games/neogeo/breakrev.png), [wh2.png](decorations/fighting_instructions/games/neogeo/wh2.png), [wh2j.png](decorations/fighting_instructions/games/neogeo/wh2j.png), [whp.png](decorations/fighting_instructions/games/neogeo/whp.png), [aof.png](decorations/fighting_instructions/games/neogeo/aof.png), [aof2.png](decorations/fighting_instructions/games/neogeo/aof2.png), [aof2bh.png](decorations/fighting_instructions/games/neogeo/aof2bh.png), [aof3.png](decorations/fighting_instructions/games/neogeo/aof3.png), [aof3bh.png](decorations/fighting_instructions/games/neogeo/aof3bh.png)
 - Start at 3 o'clock, clockwise around bottom/left, terminate at top. Only 24 affected glyphs/legends changed. All other art pixels/commands preserved; 289 public pairs validated.
