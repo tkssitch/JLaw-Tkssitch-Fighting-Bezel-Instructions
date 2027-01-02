@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo priority batch 08 - World Heroes family - 2027-01-02
+- Affected artwork: [wh2.png](decorations/fighting_instructions/games/neogeo/wh2.png), [wh2j.png](decorations/fighting_instructions/games/neogeo/wh2j.png), [whp.png](decorations/fighting_instructions/games/neogeo/whp.png)
+- 418 recorded selected command rows across three original arcade revisions; approved joystick-ball glyphs, original titles and Perfect secret select. 289 public pairs validated.
+
 ## Neo Geo batch 07: approved reference-style motion retrofit - 2027-01-02
 - Affected artwork: [wh1.png](decorations/fighting_instructions/games/neogeo/wh1.png), [breakers.png](decorations/fighting_instructions/games/neogeo/breakers.png), [breakrev.png](decorations/fighting_instructions/games/neogeo/breakrev.png)
 - Red joystick-ball anchored curved arrows and distinct full 360, 293 exact existing moves preserved. All 289 public PNG/CFG pairs validated.
