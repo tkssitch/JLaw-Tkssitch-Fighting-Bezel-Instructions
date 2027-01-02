@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo batch 10 - clockwise 360 motion correction - 2027-01-02
+- Affected artwork: [wh1.png](decorations/fighting_instructions/games/neogeo/wh1.png), [breakers.png](decorations/fighting_instructions/games/neogeo/breakers.png), [breakrev.png](decorations/fighting_instructions/games/neogeo/breakrev.png), [wh2.png](decorations/fighting_instructions/games/neogeo/wh2.png), [wh2j.png](decorations/fighting_instructions/games/neogeo/wh2j.png), [whp.png](decorations/fighting_instructions/games/neogeo/whp.png), [aof.png](decorations/fighting_instructions/games/neogeo/aof.png), [aof2.png](decorations/fighting_instructions/games/neogeo/aof2.png), [aof2bh.png](decorations/fighting_instructions/games/neogeo/aof2bh.png), [aof3.png](decorations/fighting_instructions/games/neogeo/aof3.png), [aof3bh.png](decorations/fighting_instructions/games/neogeo/aof3bh.png)
+- Start at 3 o'clock, clockwise around bottom/left, terminate at top. Only 24 affected glyphs/legends changed. All other art pixels/commands preserved; 289 public pairs validated.
+
 ## Neo Geo priority batch 09: Art of Fighting - 2027-01-02
 - Affected artwork: [aof.png](decorations/fighting_instructions/games/neogeo/aof.png), [aof2.png](decorations/fighting_instructions/games/neogeo/aof2.png), [aof2bh.png](decorations/fighting_instructions/games/neogeo/aof2bh.png), [aof3.png](decorations/fighting_instructions/games/neogeo/aof3.png), [aof3bh.png](decorations/fighting_instructions/games/neogeo/aof3bh.png)
 - All five arcade editions with 345 originally recorded command rows, exact spirit and secret variants, approved joystick-ball arrows and original art. 289 public pairs validated.
