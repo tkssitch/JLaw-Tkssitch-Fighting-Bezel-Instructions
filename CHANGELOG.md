@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo priority redesign batch 01 - 2027-01-02
+- Affected artwork: [doubledr.png](decorations/fighting_instructions/games/neogeo/doubledr.png)
+- Double Dragon '95: ten MVS fighters, 98 retained exact command rows, clearer start/end arrows, attack button definitions and meter conditions. Original title, exact alpha/CFG and center retained. 289 public PNG/CFG pairs validated; cabinet play pending.
+
 ## Whole-pack visual correction batch 47 - 2027-01-01
 - Affected artwork: [vsgongf.png](decorations/fighting_instructions/games/fbneo/vsgongf.png)
 - VS Gong Fight: source-checked 4-way, two-button arcade boxing, knockout clock, authentic score/energy/damage display and native arena composition. Exact stock geometry preserved; validated 289 pairs.
