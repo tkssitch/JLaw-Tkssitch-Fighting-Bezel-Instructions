@@ -1,5 +1,8 @@
 # Changelog
 
+## Versus-only scope correction - Ultraman - 2027-01-01
+- Removed only the Ultraman (Japan) pair from public inventory because the original arcade is one simultaneous player with alternating turns against CPU monsters. The corrected artwork and CFG remain in the private full collection and local optional pack. 289 remaining pairs in 16 systems validate, 285 custom and four authentic.
+
 ## Spectral vs Generation V201 native roster correction - 2027-01-01
 - Twelve genuine arcade selector portraits, all 98 prior curated moves and twelve Lv3 finishers, exact arcade tutorial red A/yellow B/green C/blue D instead of previous palette, unambiguous choice/combination, repeated quarter and half-circle paths, exact near/hold/conditional mechanics. Gold native HUD spirit-blade composition; frozen geometry/stock/manifest and public 290 validation PASS. Static and isolated emulator source checks only.
 

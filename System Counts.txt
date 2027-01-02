@@ -2,7 +2,7 @@ atomiswave: 9
 cps1: 8
 cps2: 28
 cps3: 9
-fbneo: 99
+fbneo: 98
 hikaru: 1
 mame: 3
 model1: 1
