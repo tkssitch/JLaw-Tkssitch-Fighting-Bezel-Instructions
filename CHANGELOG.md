@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo batch 12 - Real Bout trilogy - 2027-01-02
+- Affected artwork: [rbff1.png](decorations/fighting_instructions/games/neogeo/rbff1.png), [rbffspec.png](decorations/fighting_instructions/games/neogeo/rbffspec.png), [rbff2.png](decorations/fighting_instructions/games/neogeo/rbff2.png)
+- 372 previously recorded rows, EX/Alfred constraints, distinct game titles and portrait cards, corrected motion symbols. 289 public pairs validated.
+
 ## Neo Geo batch 11 - Fatal Fury family - 2027-01-02
 - Affected artwork: [fatfury1.png](decorations/fighting_instructions/games/neogeo/fatfury1.png), [fatfury2.png](decorations/fighting_instructions/games/neogeo/fatfury2.png), [fatfursp.png](decorations/fighting_instructions/games/neogeo/fatfursp.png), [fatfury3.png](decorations/fighting_instructions/games/neogeo/fatfury3.png)
 - Four distinct MVS games, 210 recorded rows, original titles and art, exact region/charge/plane/desperation distinctions. Corrected clockwise 360 and full 289 public pairs validated.
