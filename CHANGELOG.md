@@ -1,5 +1,8 @@
 # Changelog
 
+## Superior Soldiers native selector and motion correction - 2027-01-01
+- Seven authentic arcade portraits, all 40 previously verified rows, separate direct 90-degree curves and enlarged three-step dragon-punch paths; US Moon Slash punch retained, not Japanese kick. Original stock title/Arabian Moon/Busido exposed, native selector teal-magenta etched rail styling. Frozen geometry/stock/manifest and public 290-pair validation PASS; no physical gameplay claim.
+
 ## Solitary Fighter native dossier correction - 2027-01-01
 - All six exact arcade portraits and twelve signature commands; original notebook-derived leather/cream pages, dimensional three-button controls, simultaneous vs double-tap legend, close throw and Ben Smith guard exception, actual title and faces preserved. Frozen geometry/stock/manifest and full public 290-pair validation PASS. No physical gameplay claim.
 
