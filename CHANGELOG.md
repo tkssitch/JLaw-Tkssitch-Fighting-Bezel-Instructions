@@ -1,5 +1,8 @@
 # Changelog
 
+## Mutant Fighter World EM-5 native grapple correction - 2027-01-01
+- Eight actual arcade wrestler portraits, 96 distinct source-selected move rows, actual gauge, directional grip moves, grounded actions and clear A/B state cues. Full public 290-pair validation PASS; source and static artwork review only.
+
 ## Master's Fury native selector and power-gauge correction - 2027-01-01
 - All ten original arcade portraits and 67 source-selected move rows, native power meter, true motion and charge diagrams, original artwork retained. Full public 290-pair validation PASS; isolated selector capture and static review only.
 
