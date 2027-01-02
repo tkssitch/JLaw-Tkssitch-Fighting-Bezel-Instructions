@@ -1,5 +1,9 @@
 # Changelog
 
+## Neo Geo priority batch 06: joystick-ball motion reference - 2027-01-02
+- Affected artwork: [doubledr.png](decorations/fighting_instructions/games/neogeo/doubledr.png), [fightfev.png](decorations/fighting_instructions/games/neogeo/fightfev.png)
+- Original arcade convention: red joystick ball and bold wrapping quarter/half arrow, mirrored back. 148 exact recorded moves unchanged, 289 public pairs validated.
+
 ## Neo Geo priority batch 05: Breakers family - 2027-01-02
 - Affected artwork: [breakers.png](decorations/fighting_instructions/games/neogeo/breakers.png), [breakrev.png](decorations/fighting_instructions/games/neogeo/breakrev.png)
 - All 237 prior recorded command rows retained, distinct legal arcade rosters, wide quarter/half/360 motion paths, native titles and portrait art. 289 public PNG/CFG pairs validated; cabinet play pending.
