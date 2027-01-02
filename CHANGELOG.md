@@ -1,5 +1,8 @@
 # Changelog
 
+## Mighty Warriors 24/1 native stone and evolution correction - 2027-01-01
+- Eight actual native selector portraits with P2 names, all 23 prior move/conditional rows, explicit armed and unarmed state labels, large curved 236/632 and 2369 paths, straight charge and source-exact mutation/jump-cut context. Original pillars/characters/title retained. Frozen and full 289 public-pair validation PASS.
+
 ## Champion Wrestler native Taito flyer correction - 2027-01-01
 - Genuine 1989 Taito flyer blue period print, eight native portraits and all 16 prior signature examples, original two-button controls, contextual grapples and weapons, native power HUD and precise match decisions. Entire top and major stock faces exposed. No fabricated per-signature commands. Frozen and 289 public-pair validation PASS.
 
