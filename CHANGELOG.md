@@ -1,5 +1,8 @@
 # Changelog
 
+## Ring Rage 2.3O championship belt correction - 2027-01-01
+- Six standard fighters and two restricted bosses, eight actual arcade/flyer portraits, all 24 prior selected commands, native POWER UP pictogram, distinct grapple, run, downed and stomp context. Tournament/Battle Royal/Extra restrictions and full original artwork preserved in leather/gold belt composition. Frozen and 289 public-pair validation PASS.
+
 ## Mighty Warriors 24/1 native stone and evolution correction - 2027-01-01
 - Eight actual native selector portraits with P2 names, all 23 prior move/conditional rows, explicit armed and unarmed state labels, large curved 236/632 and 2369 paths, straight charge and source-exact mutation/jump-cut context. Original pillars/characters/title retained. Frozen and full 289 public-pair validation PASS.
 
