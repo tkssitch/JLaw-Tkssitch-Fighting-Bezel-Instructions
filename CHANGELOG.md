@@ -1,5 +1,8 @@
 # Changelog
 
+## Shanghai Kid exact native tutorial direction correction - 2027-01-01
+- Original tutorial sprite diagrams, exact high/mid/low block vs diagonal attack joystick vectors, RUSH and simultaneous punch/kick special cues. Original ring and character preserved. Full public 290-pair validation PASS; no physical gameplay claim.
+
 ## Shogun Warriors native selector and neutral-input correction - 2027-01-01
 - Eight actual arcade portraits and 64 source-selected commands, Kappa punch-only spin and exact neutral releases, real four-button grapple alternatives, original red fan retained. Full public 290-pair validation PASS; isolated selection and static review only.
 
