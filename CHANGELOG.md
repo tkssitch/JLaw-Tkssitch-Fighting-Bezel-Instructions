@@ -1,5 +1,8 @@
 # Changelog
 
+## The Killing Blade Plus native roster and secret-chain correction - 2027-01-01
+- Fourteen exact arcade portraits, 68 move rows, source-correct Twin Tartars chain IV and Jin Lun follow-up, all four chains and Plus team rules, enlarged tangible controls and directional key. Full public 290-pair validation PASS; isolated native selection and static review only.
+
 ## Gogetsuji Legends native roster and team role correction - 2027-01-01
 - All eighteen native arcade portraits, 73 selected move rows, distinct motion arcs, exact Chuck secret unlock and team roles. Source-confirmed conditions and native bronze artwork. Full public 290-pair validation PASS; isolated selection capture and static review only.
 
